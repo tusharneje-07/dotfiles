@@ -1,0 +1,4 @@
+; Eye Tracker color settings
+; The moving iris cells use this color in both output formats.
+; Format: iris=#RRGGBB
+iris=#55ccff
